@@ -6,7 +6,7 @@
   "description": "Web de Master Collections: el recorrido de un reloj en 3D, escaparate y opiniones.",
   "scripts": {
     "build": "npm run js && npm run pagina",
-    "js": "esbuild src/main.js --bundle --minify --format=esm --target=es2020 --outfile=public/app.js",
+    "js": "esbuild src/app.js src/interior.js --bundle --minify --format=esm --target=es2020 --outdir=public --entry-names=[name]",
     "pagina": "node scripts/pagina.mjs",
     "stock": "node scripts/stock.mjs && npm run pagina",
     "dev": "npm run build && python3 -m http.server 4173 --directory public",

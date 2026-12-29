@@ -1,17 +1,12 @@
 /* Genera public/index.html con todo el contenido en HTML (indexable sin JavaScript) */
-import { readFileSync, writeFileSync } from 'node:fs';
-const D = JSON.parse(readFileSync('datos.json')), HOME = 'https://www.mastercollectionsclub.com/', URL_ = 'https://mastercollections-demo.netlify.app/';
-/* HOME: web actual (fotos, fichas y textos legales). URL_: dónde vive esta página; cambiarla al publicar en el dominio */
-const INDEXAR = false; /* Pasar a true al publicar */
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const wa = (t) => `https://wa.me/34625499443?text=${encodeURIComponent(t)}`;
+import { writeFileSync } from 'node:fs';
+import { D, WEB, ORG, esc, wa, euros, marca, head, nav, footer } from './comun.mjs';
 const n = D.watches.length;
 /* Escaparate: la pieza más alta de cada marca, de mayor a menor precio, hasta diez */
-const MAX = 10, euros = (w) => +w.price.replace(/[^\d]/g, '');
-const marca = (w) => w.name.split(' ')[0].toLowerCase();
+const MAX = 10;
 const orden = [...D.watches].sort((a, b) => euros(b) - euros(a)), vistas = new Set();
 const lista = [...orden.filter((w) => !vistas.has(marca(w)) && vistas.add(marca(w))), ...orden].filter((w, i, a) => a.indexOf(w) === i).slice(0, MAX).sort((a, b) => euros(b) - euros(a));
-const otros = D.watches.filter((w) => !lista.includes(w)), desde = orden.at(-1).price, TODOS = `${HOME}#relojes`;
+const otros = D.watches.filter((w) => !lista.includes(w)), desde = orden.at(-1).price, TODOS = '/relojes.html';
 const fecha = new Date(`${D.fecha}T12:00`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
 
 const TITLE = 'Relojes de segunda mano revisados | Master Collections';
@@ -50,59 +45,34 @@ const faq = [
 ];
 
 const card = (w) => `
-      <a class="card" href="${esc(w.url)}" tabindex="-1" draggable="false"><img loading="lazy" decoding="async" src="${esc(w.img)}" alt="${esc(`${w.name}${w.used ? ' de segunda mano' : ''}`)}" width="480" height="600" draggable="false"></a>`;
+      <a class="card" href="/${esc(w.url)}" tabindex="-1" draggable="false"><img loading="lazy" decoding="async" src="/${esc(w.img)}" alt="${esc(`${w.name}${w.used ? ' de segunda mano' : ''}`)}" width="480" height="600" draggable="false"></a>`;
 const ficha = (w, i) => { const [ref, ...rest] = w.ref.split(' · '); return `
       <article class="panel ficha">
         <p class="chap">${i + 1} de ${lista.length}</p>
         <h3>${esc(w.name)}</h3>
         <p>${esc(ref)}${rest.length ? `<br>${esc(rest.join(' · '))}` : ''}</p>
         <p class="price">${esc(w.price)}${w.was ? ` <s>${esc(w.was)}</s>` : ''}</p>
-        <a class="link" href="${esc(w.url)}">Ver fotos y ficha</a>
+        <a class="link" href="/${esc(w.url)}">Ver fotos y ficha</a>
       </article>`; };
 const fotos = D.msgs.filter((m) => m.img), resto = D.msgs.filter((m) => !m.img);
 const quote = (m) => `<blockquote>${m.lines.map((l) => `<p>${esc(l)}</p>`).join('')}</blockquote><figcaption>${m.name ? `<b>${esc(m.name)}</b> ` : ''}${esc(m.who)}</figcaption>`;
 
-const ld = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'Organization', '@id': `${HOME}#org`, name: 'Master Collections', url: HOME, logo: `${HOME}img/icono.png`, email: 'info@mastercollectionsclub.com', telephone: '+34625499443', founder: { '@type': 'Person', name: 'Tony' }, address: { '@type': 'PostalAddress', addressLocality: 'Barcelona', addressCountry: 'ES' }, sameAs: ['https://www.youtube.com/@MasterCollectionsClub', 'https://www.instagram.com/mastercollections_', D.wallapop] },
-  { '@type': 'WebPage', '@id': URL_, url: URL_, name: TITLE, description: DESC, inLanguage: 'es-ES', publisher: { '@id': `${HOME}#org` }, dateModified: D.fecha, primaryImageOfPage: `${URL_}og.jpg` },
-  { '@type': 'ItemList', name: 'Relojes en stock', numberOfItems: lista.length, itemListElement: lista.map((w, i) => ({ '@type': 'ListItem', position: i + 1, name: w.name, url: w.url })) },
+const graph = [
+  ORG,
+  { '@type': 'WebSite', '@id': `${WEB}#web`, url: WEB, name: 'Master Collections', inLanguage: 'es-ES', publisher: { '@id': `${WEB}#org` } },
+  { '@type': 'WebPage', '@id': WEB, url: WEB, name: TITLE, description: DESC, inLanguage: 'es-ES', isPartOf: { '@id': `${WEB}#web` }, dateModified: D.fecha, primaryImageOfPage: `${WEB}og.jpg` },
+  { '@type': 'ItemList', name: 'Relojes en stock', numberOfItems: lista.length, itemListElement: lista.map((w, i) => ({ '@type': 'ListItem', position: i + 1, name: w.name, url: WEB + w.url })) },
   { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
-] };
+];
 
-writeFileSync('public/index.html', `<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${TITLE}</title>
-<meta name="description" content="${DESC}">
-<meta name="robots" content="${INDEXAR ? 'index, follow, max-image-preview:large' : 'noindex'}">
-<link rel="canonical" href="${URL_}">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="Master Collections">
-<meta property="og:title" content="Relojes de segunda mano, revisados uno a uno">
-<meta property="og:description" content="${DESC}">
-<meta property="og:url" content="${URL_}">
-<meta property="og:image" content="${URL_}og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#05070b">
-<link rel="icon" href="${HOME}img/icono.png">
-<link rel="preload" href="fuentes/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
-<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
-</head>
+writeFileSync('public/index.html', `${head({ title: TITLE, desc: DESC, og: 'Relojes de segunda mano, revisados uno a uno', graph })}
 <body>
 <canvas id="gl" aria-hidden="true"></canvas>
 <div id="poster" aria-hidden="true"></div>
 <div class="note3d" aria-hidden="true"><i></i><b></b></div>
 <div class="progress" aria-hidden="true"><i></i></div>
 
-<header class="nav">
-  <a href="#inicio" class="logo"><img src="${HOME}img/logo-completo-claro.webp" alt="Master Collections, compraventa de relojes" width="104" height="66"></a>
-  <nav aria-label="Secciones"><a href="#viaje">Cómo los reviso</a><a href="#stock">Relojes en stock</a><a href="#opiniones">Opiniones</a><a href="#vender">Vender mi reloj</a></nav>
-  <a class="talk" href="${wa('Hola Tony, vengo de la web y quería preguntarte por un reloj.')}" target="_blank" rel="noopener">WhatsApp</a>
-</header>
+${nav('')}
 
 <main>
 <section id="inicio" class="hero" data-t0="0" data-t1="1">
@@ -121,7 +91,7 @@ writeFileSync('public/index.html', `<!doctype html>
 <section id="stock" class="act carril" data-t0="7" data-t1="8" style="--steps:${((lista.length + 2) * 0.3).toFixed(2)}" aria-label="Relojes en stock">
   <div class="pin">
     <div class="cards">${lista.map(card).join('')}
-      <a class="card mas" href="${TODOS}" tabindex="-1" draggable="false" aria-hidden="true">${otros.slice(0, 9).map((w) => `<img loading="lazy" decoding="async" src="${esc(w.img)}" alt="" width="160" height="200" draggable="false">`).join('')}<b>+${otros.length}</b></a>
+      <a class="card mas" href="${TODOS}" tabindex="-1" draggable="false" aria-hidden="true">${otros.slice(0, 9).map((w) => `<img loading="lazy" decoding="async" src="/${esc(w.img)}" alt="" width="160" height="200" draggable="false">`).join('')}<b>+${otros.length}</b></a>
     </div>
     <div class="panels">
       <article class="panel">
@@ -132,8 +102,8 @@ writeFileSync('public/index.html', `<!doctype html>
       </article>${lista.map(ficha).join('')}
       <article class="panel ficha">
         <p class="chap">Y hay más</p>
-        <h3>Otros ${otros.length} relojes te esperan en la web</h3>
-        <p>Desde ${desde}, con filtros por marca y precio. Cada uno, con sus fotos y su ficha.</p>
+        <h3>Otros ${otros.length} relojes te esperan</h3>
+        <p>Desde ${desde}, de todas las marcas y precios. Cada uno, con sus fotos y su ficha.</p>
         <a class="btn" href="${TODOS}">Ver los ${n} relojes</a>
       </article>
     </div>
@@ -153,7 +123,7 @@ writeFileSync('public/index.html', `<!doctype html>
 <section id="opiniones" class="act carril" data-t0="12" data-t1="13" style="--steps:${(fotos.length * 0.42).toFixed(2)}" aria-label="Opiniones de clientes">
   <div class="pin">
     <div class="cards">${fotos.map((m) => `
-      <div class="card"><img loading="lazy" decoding="async" src="${esc(m.img)}" alt="${esc(m.who.replace(/^Compró un/, 'Reloj recibido por un cliente:'))}" width="480" height="600" draggable="false"></div>`).join('')}
+      <div class="card"><img loading="lazy" decoding="async" src="/${esc(m.img)}" alt="${esc(m.who.replace(/^Compró un/, 'Reloj recibido por un cliente:'))}" width="480" height="600" draggable="false"></div>`).join('')}
     </div>
     <div class="panels">
       <header class="fijo"><p class="chap">Mensajes de clientes al recibir su reloj</p><h2>Ahora hablan ellos</h2></header>${fotos.map((m) => `
@@ -206,12 +176,10 @@ writeFileSync('public/index.html', `<!doctype html>
 </section>
 </main>
 
-<footer>
-  <p>© 2026 Master Collections. Compraventa de relojes en Barcelona.</p>
-  <p><a href="${HOME}">Todos los relojes</a><a href="${HOME}aviso-legal.html">Aviso legal</a><a href="${HOME}privacidad.html">Privacidad</a><a href="${HOME}cookies.html">Cookies</a></p>
-</footer>
-<script type="module" src="app.js"></script>
+${footer}
+<script type="module" src="/app.js"></script>
 </body>
 </html>
 `);
 console.log('index.html:', n, 'relojes. Título', TITLE.length, 'car., descripción', DESC.length, 'car.');
+await import('./interiores.mjs');

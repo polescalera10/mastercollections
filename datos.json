@@ -2,261 +2,1621 @@
  "fecha": "2026-12-29",
  "watches": [
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r7f1129d445a25234.webp",
+   "img": "fotos/r7f1129d445a25234.webp",
    "name": "Oris Big Crown ProPilot Day Date",
    "ref": "Ref. 01 752 7698 4065-07 8 22 19 · 45 mm · full set",
-   "url": "https://www.mastercollectionsclub.com/oris-big-crown-propilot-day-date-01-752-7698-4065-07-8-22-19.html",
+   "url": "oris-big-crown-propilot-day-date-01-752-7698-4065-07-8-22-19.html",
    "price": "800 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r7f1129d445a25234.webp",
+    "fotos/r47bcc87d6cb56d07.webp",
+    "fotos/r72ab0c220ba4086e.webp",
+    "fotos/r463f637a770ce1cf.webp",
+    "fotos/r6702e601bf350270.webp",
+    "fotos/r2a6d1986153c0511.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "01 752 7698 4065-07 8 22 19"
+    ],
+    [
+     "Tamaño",
+     "45 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático Oris 752"
+    ],
+    [
+     "Reserva de marcha",
+     "38 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro (fondo visto)"
+    ],
+    [
+     "Esfera",
+     "Azul con números arábigos"
+    ],
+    [
+     "Bisel",
+     "Fijo de acero estriado"
+    ],
+    [
+     "Sumergible",
+     "100 m"
+    ],
+    [
+     "Estado",
+     "8.5/10"
+    ],
+    [
+     "Contenido",
+     "Full set"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/rb625c8ae38931899.webp",
+   "img": "fotos/rb625c8ae38931899.webp",
    "name": "Tissot Seastar 1000 Powermatic 80",
    "ref": "Ref. T120.407.11.091.01 · 43 mm · reloj, caja y garantía (12/2021)",
-   "url": "https://www.mastercollectionsclub.com/tissot-seastar-1000-powermatic-80-t120-407-11-091-01.html",
+   "url": "tissot-seastar-1000-powermatic-80-t120-407-11-091-01.html",
    "price": "550 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/rb625c8ae38931899.webp",
+    "fotos/rc75accf5605f3584.webp",
+    "fotos/r751aea7ea5bb1a45.webp",
+    "fotos/r0143d963a800606c.webp",
+    "fotos/r4b03c8873b552294.webp",
+    "fotos/rb987b0bdf4d5dee3.webp",
+    "fotos/rac179098f10cf6c9.webp",
+    "fotos/rdec79066df2af69c.webp",
+    "fotos/re98f6eadf4401c94.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "T120.407.11.091.01"
+    ],
+    [
+     "Tamaño",
+     "43 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático Powermatic 80"
+    ],
+    [
+     "Reserva de marcha",
+     "80 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Verde degradada"
+    ],
+    [
+     "Bisel",
+     "Cerámica negra"
+    ],
+    [
+     "Sumergible",
+     "300 m"
+    ],
+    [
+     "Estado",
+     "8/10"
+    ],
+    [
+     "Contenido",
+     "Reloj, caja y garantía (12/2021)"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r8ce7ec771cc2d720.webp",
+   "img": "fotos/r8ce7ec771cc2d720.webp",
    "name": "Seiko 5 Sports",
    "ref": "Ref. SRPD63K1 · 42,5 mm · reloj, caja, instrucciones y garantía europea (04/2025)",
-   "url": "https://www.mastercollectionsclub.com/seiko-5-sports-srpd63k1.html",
+   "url": "seiko-5-sports-srpd63k1.html",
    "price": "245 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r8ce7ec771cc2d720.webp",
+    "fotos/r2f53016134a903d3.webp",
+    "fotos/r2d73e3d378e1c399.webp",
+    "fotos/rc6aa02de9ffe4cfd.webp",
+    "fotos/r4d15f75546635dd5.webp",
+    "fotos/rff960a69435ec68e.webp",
+    "fotos/rd27d556abb38507f.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "SRPD63K1"
+    ],
+    [
+     "Tamaño",
+     "42,5 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático 4R36"
+    ],
+    [
+     "Reserva de marcha",
+     "41 horas"
+    ],
+    [
+     "Cristal",
+     "Hardlex"
+    ],
+    [
+     "Esfera",
+     "Verde sunburst con detalles en oro rosa"
+    ],
+    [
+     "Bisel",
+     "Aluminio verde"
+    ],
+    [
+     "Sumergible",
+     "100 m"
+    ],
+    [
+     "Estado",
+     "10/10"
+    ],
+    [
+     "Contenido",
+     "Reloj, caja, instrucciones y garantía europea (04/2025)"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/rc9d04984328ac2b6.webp",
+   "img": "fotos/rc9d04984328ac2b6.webp",
    "name": "Certina DS Action Diver Powermatic 80",
    "ref": "Ref. C032.407.11.041.00 · 43 mm · full set y eslabones extra",
-   "url": "https://www.mastercollectionsclub.com/certina-ds-action-diver-powermatic-80-c032-407-11-041-00.html",
+   "url": "certina-ds-action-diver-powermatic-80-c032-407-11-041-00.html",
    "price": "475 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/rc9d04984328ac2b6.webp",
+    "fotos/rc9f7967dbc95fe18.webp",
+    "fotos/r36e9847645aa7033.webp",
+    "fotos/r84d641657d696b5e.webp",
+    "fotos/r81dd70847db6cc72.webp",
+    "fotos/r258a2c957c65333d.webp",
+    "fotos/ra0da21c06b24390c.webp",
+    "fotos/rd4bc2fe614de90b3.webp",
+    "fotos/r1a469b7da5573f74.webp",
+    "fotos/r7d7cbc494db49d25.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "C032.407.11.041.00"
+    ],
+    [
+     "Tamaño",
+     "43 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático Powermatic 80"
+    ],
+    [
+     "Reserva de marcha",
+     "80 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro antirreflejo"
+    ],
+    [
+     "Esfera",
+     "Azul"
+    ],
+    [
+     "Bisel",
+     "Unidireccional de aluminio azul"
+    ],
+    [
+     "Sumergible",
+     "300 m (certificado ISO 6425)"
+    ],
+    [
+     "Estado",
+     "8/10"
+    ],
+    [
+     "Contenido",
+     "Full set (caja y tarjeta de garantía de 06/2020), con brazalete de acero y eslabones extra. Estuche con marcas de uso"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/rd72c4af4157059d6.webp",
+   "img": "fotos/rd72c4af4157059d6.webp",
    "name": "Seiko Prospex Diver 200 m, Baby Marinemaster 140 aniversario, edición limitada",
    "ref": "Ref. SPB207J1 · 42 mm · reloj, caja, instrucciones y garantía (03/2021)",
-   "url": "https://www.mastercollectionsclub.com/seiko-prospex-diver-200-m-baby-marinemaster-140-aniversario-edicion-li.html",
+   "url": "seiko-prospex-diver-200-m-baby-marinemaster-140-aniversario-edicion-li.html",
    "price": "675 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/rd72c4af4157059d6.webp",
+    "fotos/r533a11a2003e8875.webp",
+    "fotos/rc07e9a3dd3d26d67.webp",
+    "fotos/r07fce5c1a91c9739.webp",
+    "fotos/r8a9878300701fb36.webp",
+    "fotos/r627e0133cebff775.webp",
+    "fotos/rfdd2ef1cd61f7ff6.webp",
+    "fotos/r02ece361ecedab16.webp",
+    "fotos/re7a98a91f5fd18ca.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "SPB207J1"
+    ],
+    [
+     "Tamaño",
+     "42 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático 6R35"
+    ],
+    [
+     "Reserva de marcha",
+     "70 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Verde"
+    ],
+    [
+     "Bisel",
+     "Negro"
+    ],
+    [
+     "Sumergible",
+     "200 m"
+    ],
+    [
+     "Estado",
+     "9,5/10"
+    ],
+    [
+     "Contenido",
+     "Reloj, caja, instrucciones y garantía (03/2021)"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r8f5c42d98b76a8dc.webp",
+   "img": "fotos/r8f5c42d98b76a8dc.webp",
    "name": "Seiko Prospex King Samurai PADI Special Edition",
    "ref": "Ref. SRPG21K1 · 43,8mm · full Set",
-   "url": "https://www.mastercollectionsclub.com/seiko-prospex-king-samurai-padi-special-edition-srpg21k1.html",
+   "url": "seiko-prospex-king-samurai-padi-special-edition-srpg21k1.html",
    "price": "450 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r8f5c42d98b76a8dc.webp",
+    "fotos/r5052740cac1d0e73.webp",
+    "fotos/r945a52ef5d4e4c02.webp",
+    "fotos/r806fbadff3e9755c.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "SRPG21K1"
+    ],
+    [
+     "Tamaño",
+     "43,8mm"
+    ],
+    [
+     "Movimiento",
+     "Automático Seiko Calibre 4R35"
+    ],
+    [
+     "Cristal",
+     "Zafiro con lupa"
+    ],
+    [
+     "Sumergible",
+     "200m"
+    ],
+    [
+     "Estado",
+     "8,75/10"
+    ],
+    [
+     "Contenido",
+     "Full Set"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r2f7451c25d4fbc02.webp",
+   "img": "fotos/r2f7451c25d4fbc02.webp",
    "name": "Seiko Prospex 1968 Diver’s Modern Re-interpretation “Baby Marinemaster”",
    "ref": "Ref. SPB187J1 · 42mm · full Set",
-   "url": "https://www.mastercollectionsclub.com/seiko-prospex-1968-diver-s-modern-re-interpretation-baby-marinemaster-.html",
+   "url": "seiko-prospex-1968-diver-s-modern-re-interpretation-baby-marinemaster-.html",
    "price": "685 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r2f7451c25d4fbc02.webp",
+    "fotos/r261e0bbbc36d114a.webp",
+    "fotos/r42e2bf2cc1bb9001.webp",
+    "fotos/rc3c56fb6101eb403.webp",
+    "fotos/r115697cf66c14fcd.webp",
+    "fotos/rfcbc062b97d7770a.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "SPB187J1"
+    ],
+    [
+     "Tamaño",
+     "42mm"
+    ],
+    [
+     "Movimiento",
+     "Automático Seiko Calibre 6R35"
+    ],
+    [
+     "Reserva de marcha",
+     "70 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro curvado con tratamiento antirreflejos"
+    ],
+    [
+     "Sumergible",
+     "200m"
+    ],
+    [
+     "Estado",
+     "8,5/10"
+    ],
+    [
+     "Contenido",
+     "Full Set"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r1763fd5fa56ec8d6.webp",
+   "img": "fotos/r1763fd5fa56ec8d6.webp",
    "name": "Tissot Gentleman Quartz",
    "ref": "Ref. T127.410.11.031.00 · 40mm · full Set, garantía 09/2023",
-   "url": "https://www.mastercollectionsclub.com/tissot-gentleman-quartz-t127-410-11-031-00.html",
+   "url": "tissot-gentleman-quartz-t127-410-11-031-00.html",
    "price": "245 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r1763fd5fa56ec8d6.webp",
+    "fotos/r843849fa732f7583.webp",
+    "fotos/r46507c0f06de37b6.webp",
+    "fotos/refb17b576e9c0de5.webp",
+    "fotos/reef1a1edf4747617.webp",
+    "fotos/r8e98bd921b992662.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "T127.410.11.031.00"
+    ],
+    [
+     "Tamaño",
+     "40mm"
+    ],
+    [
+     "Movimiento",
+     "Cuarzo suizo ETA F06.115, función: fecha"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Plateada"
+    ],
+    [
+     "Sumergible",
+     "100m"
+    ],
+    [
+     "Estado",
+     "9/10"
+    ],
+    [
+     "Contenido",
+     "Full Set, garantía 09/2023"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r68f64a15d65e187c.webp",
+   "img": "fotos/r68f64a15d65e187c.webp",
    "name": "Tissot PR516 Chronograph",
    "ref": "Ref. T149.417.11.051.00 · 40 mm · full set",
-   "url": "https://www.mastercollectionsclub.com/tissot-pr516-chronograph-t149-417-11-051-00.html",
+   "url": "tissot-pr516-chronograph-t149-417-11-051-00.html",
    "price": "285 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r68f64a15d65e187c.webp",
+    "fotos/r74bcacc701da8566.webp",
+    "fotos/rcdd0a93f6e010852.webp",
+    "fotos/ra67af729a9bd9a2c.webp",
+    "fotos/re0b7acf97975482c.webp",
+    "fotos/rc4deea4545228ad8.webp",
+    "fotos/rb8c3309ce19e468f.webp",
+    "fotos/r67460619b15d9717.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "T149.417.11.051.00"
+    ],
+    [
+     "Tamaño",
+     "40 mm"
+    ],
+    [
+     "Movimiento",
+     "Cuarzo suizo, cronógrafo (cal. G10.212 PowerDrive)"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Negra con tres subesferas"
+    ],
+    [
+     "Bisel",
+     "Fijo, negro y crema, con taquímetro y pulsómetro"
+    ],
+    [
+     "Sumergible",
+     "100 m"
+    ],
+    [
+     "Estado",
+     "10/10"
+    ],
+    [
+     "Contenido",
+     "Full set"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r6641644d51e8b688.webp",
+   "img": "fotos/r6641644d51e8b688.webp",
    "name": "Tissot Gentleman Powermatic 80 Silicium",
    "ref": "Ref. T127.407.11.091.01 · 40 mm · full set",
-   "url": "https://www.mastercollectionsclub.com/tissot-gentleman-powermatic-80-silicium-t127-407-11-091-01.html",
+   "url": "tissot-gentleman-powermatic-80-silicium-t127-407-11-091-01.html",
    "price": "490 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r6641644d51e8b688.webp",
+    "fotos/r26bb55f5a8c9642d.webp",
+    "fotos/r4a6b14b282372275.webp",
+    "fotos/rbd09712993e45fbe.webp",
+    "fotos/r160c3df6d746378f.webp",
+    "fotos/r5c0e0fcd8ca0e370.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "T127.407.11.091.01"
+    ],
+    [
+     "Tamaño",
+     "40 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático Powermatic 80, espiral de silicio"
+    ],
+    [
+     "Reserva de marcha",
+     "80 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Verde"
+    ],
+    [
+     "Bisel",
+     "Acero, liso"
+    ],
+    [
+     "Sumergible",
+     "100 m"
+    ],
+    [
+     "Estado",
+     "7,5/10"
+    ],
+    [
+     "Contenido",
+     "Full set"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/rd7b1fc0bc53d7650.webp",
+   "img": "fotos/rd7b1fc0bc53d7650.webp",
    "name": "Rado Coupole Classic Automatic",
    "ref": "Ref. R22860152 · 38 mm (37,7 mm exactos) · reloj y caja",
-   "url": "https://www.mastercollectionsclub.com/rado-coupole-classic-automatic-r22860152.html",
+   "url": "rado-coupole-classic-automatic-r22860152.html",
    "price": "700 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/rd7b1fc0bc53d7650.webp",
+    "fotos/rf51277138fd236f9.webp",
+    "fotos/r365b60aee5093615.webp",
+    "fotos/r76ea125fb9779797.webp",
+    "fotos/r6f93bd55958af706.webp",
+    "fotos/r71051a0e297e9263.webp",
+    "fotos/r2ad2b05a3f32519d.webp",
+    "fotos/re8493f202f3bdede.webp",
+    "fotos/r36d083823c678ca8.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "R22860152"
+    ],
+    [
+     "Tamaño",
+     "38 mm (37,7 mm exactos)"
+    ],
+    [
+     "Movimiento",
+     "Automático, 25 rubíes, fondo visto"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Negra con acabado en rayos, fecha a las 3"
+    ],
+    [
+     "Bisel",
+     "Acero, liso"
+    ],
+    [
+     "Sumergible",
+     "50 m"
+    ],
+    [
+     "Estado",
+     "9/10"
+    ],
+    [
+     "Contenido",
+     "Reloj y caja. Brazalete: acero y cerámica negra"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r3c835bd761f3cc77.webp",
+   "img": "fotos/r3c835bd761f3cc77.webp",
    "name": "Tissot PR100 Calendario Fase Lunar",
    "ref": "Ref. P361/461 · 34 mm · solo reloj",
-   "url": "https://www.mastercollectionsclub.com/tissot-pr100-calendario-fase-lunar-p361-461.html",
+   "url": "tissot-pr100-calendario-fase-lunar-p361-461.html",
    "price": "250 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r3c835bd761f3cc77.webp",
+    "fotos/r6f1d7baff4067129.webp",
+    "fotos/r82bc0363ebe238fa.webp",
+    "fotos/re7d20db48ddc31c9.webp",
+    "fotos/racde79d61d91922f.webp",
+    "fotos/rcb1ae95e88d38522.webp",
+    "fotos/r1fc436c088b898b8.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "P361/461"
+    ],
+    [
+     "Tamaño",
+     "34 mm"
+    ],
+    [
+     "Movimiento",
+     "Cuarzo, con día, fecha, mes y fase lunar"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Blanca texturizada, índices dorados"
+    ],
+    [
+     "Bisel",
+     "Dorado, de 12 lados"
+    ],
+    [
+     "Sumergible",
+     "100 m"
+    ],
+    [
+     "Estado",
+     "7,5/10"
+    ],
+    [
+     "Contenido",
+     "Solo reloj. Correa: negra, no original de Tissot"
+    ]
+   ],
+   "avisoSerie": false
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r5954b9b08d6ad25f.webp",
+   "img": "fotos/r5954b9b08d6ad25f.webp",
    "name": "TAG Heuer Formula 1",
    "ref": "Ref. WA1214 · 34,5 mm sin corona · solo reloj",
-   "url": "https://www.mastercollectionsclub.com/tag-heuer-formula-1-wa1214.html",
+   "url": "tag-heuer-formula-1-wa1214.html",
    "price": "395 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r5954b9b08d6ad25f.webp",
+    "fotos/re9762aeff97fceb6.webp",
+    "fotos/re995abaa84fb42d4.webp",
+    "fotos/r23a6b515a14e74ec.webp",
+    "fotos/r357701d39f59d74e.webp",
+    "fotos/r7499e3bb30be7eb7.webp",
+    "fotos/r2d440ce9acc7a0db.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "WA1214"
+    ],
+    [
+     "Tamaño",
+     "34,5 mm sin corona"
+    ],
+    [
+     "Movimiento",
+     "Cuarzo"
+    ],
+    [
+     "Cristal",
+     "Mineral"
+    ],
+    [
+     "Esfera",
+     "Negra con anillo rojo, fecha a las 3"
+    ],
+    [
+     "Bisel",
+     "Negro, con desgaste visible"
+    ],
+    [
+     "Sumergible",
+     "200 m"
+    ],
+    [
+     "Estado",
+     "7/10, señales de uso y desgaste visible en bisel"
+    ],
+    [
+     "Contenido",
+     "Solo reloj"
+    ]
+   ],
+   "avisoSerie": false
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r476063d71a7db6f5.webp",
+   "img": "fotos/r476063d71a7db6f5.webp",
    "name": "Longines Quartz Vintage",
    "ref": "Ref. 6331 · 34 mm · solo reloj",
-   "url": "https://www.mastercollectionsclub.com/longines-quartz-vintage-6331.html",
+   "url": "longines-quartz-vintage-6331.html",
    "price": "180 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r476063d71a7db6f5.webp",
+    "fotos/r7f008139bb358b14.webp",
+    "fotos/rf860fb670a3f3908.webp",
+    "fotos/r3f57a602e5042927.webp",
+    "fotos/rc9cbb1ad9553662a.webp",
+    "fotos/ra8a3f5730d2ca033.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "6331"
+    ],
+    [
+     "Tamaño",
+     "34 mm"
+    ],
+    [
+     "Movimiento",
+     "Cuarzo, calibre Longines 978"
+    ],
+    [
+     "Cristal",
+     "Mineral"
+    ],
+    [
+     "Esfera",
+     "Champán, índices de bastón"
+    ],
+    [
+     "Estado",
+     "6,5/10, señales de uso y pátina en esfera y caja"
+    ],
+    [
+     "Contenido",
+     "Solo reloj. Caja: dorada, fondo de acero. Correa: piel marrón"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r24e88f2bd76574ea.webp",
+   "img": "fotos/r24e88f2bd76574ea.webp",
    "name": "Citizen Promaster Diver Automatic",
    "ref": "Ref. NY0086-83L · 42 mm · reloj y papeles, eslabones extra",
-   "url": "https://www.mastercollectionsclub.com/citizen-promaster-diver-automatic-ny0086-83l.html",
+   "url": "citizen-promaster-diver-automatic-ny0086-83l.html",
    "price": "210 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r24e88f2bd76574ea.webp",
+    "fotos/r42a4a05599342cf9.webp",
+    "fotos/r7d33b3cc86aef7dd.webp",
+    "fotos/r98547d34189335f2.webp",
+    "fotos/r589c0f4c43ae6f7e.webp",
+    "fotos/r2e831d275871dafb.webp",
+    "fotos/rf156b3592f9a2f74.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "NY0086-83L"
+    ],
+    [
+     "Tamaño",
+     "42 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático Citizen, 40 h de reserva de marcha"
+    ],
+    [
+     "Cristal",
+     "Mineral"
+    ],
+    [
+     "Esfera",
+     "Azul oscuro, día y fecha"
+    ],
+    [
+     "Bisel",
+     "Giratorio, azul y rojo"
+    ],
+    [
+     "Sumergible",
+     "200 m"
+    ],
+    [
+     "Estado",
+     "10/10"
+    ],
+    [
+     "Contenido",
+     "Reloj y papeles, eslabones extra"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r93d88536a2404593.webp",
+   "img": "fotos/r93d88536a2404593.webp",
    "name": "Seiko Prospex Turtle \"Blue Lagoon\" Edición Limitada",
    "ref": "Ref. SRPB11K1 · 45 mm · full set",
-   "url": "https://www.mastercollectionsclub.com/seiko-prospex-turtle-blue-lagoon-edicion-limitada-srpb11k1.html",
+   "url": "seiko-prospex-turtle-blue-lagoon-edicion-limitada-srpb11k1.html",
    "price": "425 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r93d88536a2404593.webp",
+    "fotos/r8858d6514dbed333.webp",
+    "fotos/ra4967af23cdc6953.webp",
+    "fotos/rf3241ffa1a2d9783.webp",
+    "fotos/r3218a275bec9908e.webp",
+    "fotos/r1656d19655c6140b.webp",
+    "fotos/r6691a52e0f26e373.webp",
+    "fotos/rb21d7891bc719a68.webp",
+    "fotos/rcc372cc7b6238a8c.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "SRPB11K1"
+    ],
+    [
+     "Tamaño",
+     "45 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático Seiko 4R36, 41 h de reserva de marcha"
+    ],
+    [
+     "Cristal",
+     "Hardlex"
+    ],
+    [
+     "Esfera",
+     "Azul efecto sol, segundero amarillo, día y fecha"
+    ],
+    [
+     "Bisel",
+     "Giratorio, azul oscuro y turquesa"
+    ],
+    [
+     "Sumergible",
+     "200 m"
+    ],
+    [
+     "Estado",
+     "9/10"
+    ],
+    [
+     "Contenido",
+     "Full set"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/rc2b408d853fee616.webp",
+   "img": "fotos/rc2b408d853fee616.webp",
    "name": "Spinnaker Spence 300 Automatic Pitch Black",
    "ref": "Ref. SP-5097-11 · 40 mm (grosor 10,9 mm) · full set y correa de piel extra",
-   "url": "https://www.mastercollectionsclub.com/spinnaker-spence-300-automatic-pitch-black-sp-5097-11.html",
+   "url": "spinnaker-spence-300-automatic-pitch-black-sp-5097-11.html",
    "price": "375 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/rc2b408d853fee616.webp",
+    "fotos/rd9e1632fae16cb07.webp",
+    "fotos/r31801b7299185ea4.webp",
+    "fotos/r4583bc699f1f3a69.webp",
+    "fotos/rdff5fd706b98e401.webp",
+    "fotos/rf2494690406a64f6.webp",
+    "fotos/rb704e7fba6c668cc.webp",
+    "fotos/re60cd74ced656723.webp",
+    "fotos/r3b2e0d4ae74b09c3.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "SP-5097-11"
+    ],
+    [
+     "Tamaño",
+     "40 mm (grosor 10,9 mm)"
+    ],
+    [
+     "Movimiento",
+     "Automático Miyota 9039, reserva de marcha de unas 42 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro con tratamiento antirreflejos"
+    ],
+    [
+     "Esfera",
+     "Negra"
+    ],
+    [
+     "Bisel",
+     "Giratorio unidireccional, negro, de aluminio"
+    ],
+    [
+     "Sumergible",
+     "300 m"
+    ],
+    [
+     "Estado",
+     "8,5/10"
+    ],
+    [
+     "Contenido",
+     "Full set. Brazalete: acero inoxidable, con correa de piel negra extra"
+    ]
+   ],
+   "avisoSerie": false
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r0e44b1898895d289.webp",
+   "img": "fotos/r0e44b1898895d289.webp",
    "name": "Seiko Prospex \"Baby Marinemaster\"",
    "ref": "Ref. SPB185J1 · 42 mm (grosor 12,5 mm) · full set, con garantía de 24/07/2025",
-   "url": "https://www.mastercollectionsclub.com/seiko-prospex-baby-marinemaster-spb185j1.html",
+   "url": "seiko-prospex-baby-marinemaster-spb185j1.html",
    "price": "675 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r0e44b1898895d289.webp",
+    "fotos/rd777adb404f43fc2.webp",
+    "fotos/r26e962dcaf6429db.webp",
+    "fotos/r32263873d9831f33.webp",
+    "fotos/r464e455f8bef31ac.webp",
+    "fotos/r599ad2af8126e3f8.webp",
+    "fotos/r55979b83926071cb.webp",
+    "fotos/r431ea53ad0aeaf20.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "SPB185J1"
+    ],
+    [
+     "Tamaño",
+     "42 mm (grosor 12,5 mm)"
+    ],
+    [
+     "Movimiento",
+     "Automático, calibre 6R35"
+    ],
+    [
+     "Cristal",
+     "Zafiro con tratamiento antirreflejos"
+    ],
+    [
+     "Esfera",
+     "Negra, con fecha"
+    ],
+    [
+     "Bisel",
+     "Giratorio, plateado"
+    ],
+    [
+     "Sumergible",
+     "200 m"
+    ],
+    [
+     "Estado",
+     "8/10"
+    ],
+    [
+     "Contenido",
+     "Full set, con garantía de 24/07/2025. Brazalete: acero inoxidable"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/rdcbab31a38512a8d.webp",
+   "img": "fotos/rdcbab31a38512a8d.webp",
    "name": "Certina DS Action Day-Date Powermatic 80",
    "ref": "Ref. C032.430.11.091.00 · 41 mm (grosor 11,96 mm) · reloj y papeles",
-   "url": "https://www.mastercollectionsclub.com/certina-ds-action-day-date-powermatic-80-c032-430-11-091-00.html",
+   "url": "certina-ds-action-day-date-powermatic-80-c032-430-11-091-00.html",
    "price": "500 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/rdcbab31a38512a8d.webp",
+    "fotos/r320ca11e3bd589ed.webp",
+    "fotos/ra0320ef8d77e4c9b.webp",
+    "fotos/r8012692de4ccd0a3.webp",
+    "fotos/r67eaa527c9cfe79a.webp",
+    "fotos/r9b20143efb8146de.webp",
+    "fotos/r78c6ae80c2ba5cab.webp",
+    "fotos/r3b1f9333ad9fce67.webp",
+    "fotos/ra9050ee4a992554d.webp",
+    "fotos/r64fb85ae8bd63fda.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "C032.430.11.091.00"
+    ],
+    [
+     "Tamaño",
+     "41 mm (grosor 11,96 mm)"
+    ],
+    [
+     "Movimiento",
+     "Automático Powermatic 80, 80 horas de reserva de marcha, con día y fecha"
+    ],
+    [
+     "Cristal",
+     "Zafiro con tratamiento antirreflejos"
+    ],
+    [
+     "Esfera",
+     "Verde, efecto rayos de sol"
+    ],
+    [
+     "Bisel",
+     "Fijo, de acero inoxidable"
+    ],
+    [
+     "Sumergible",
+     "200 m"
+    ],
+    [
+     "Estado",
+     "9/10, con marcas de uso en la tapa y los eslabones pulidos"
+    ],
+    [
+     "Contenido",
+     "Reloj y papeles. Brazalete: acero inoxidable"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r5995f92e4cf5adfa.webp",
+   "img": "fotos/r5995f92e4cf5adfa.webp",
    "name": "Hamilton Khaki Field Day Date Auto",
    "ref": "Ref. H70535031 · 42 mm (grosor 11,6 mm) · full set, con garantía de 04/07/2026",
-   "url": "https://www.mastercollectionsclub.com/hamilton-khaki-field-day-date-auto-h70535031.html",
+   "url": "hamilton-khaki-field-day-date-auto-h70535031.html",
    "price": "550 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r5995f92e4cf5adfa.webp",
+    "fotos/r98622623817bbf6f.webp",
+    "fotos/r474b6e421968f29f.webp",
+    "fotos/r633ff241a485cb69.webp",
+    "fotos/rc02390ad99b642a6.webp",
+    "fotos/r8d746b566b96574c.webp",
+    "fotos/r8de3c78c53e9238e.webp",
+    "fotos/r77b0d45d6a990971.webp",
+    "fotos/r65691585bfbd76d0.webp",
+    "fotos/rb401d91aede31b67.webp",
+    "fotos/r9351404ac799aca5.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "H70535031"
+    ],
+    [
+     "Tamaño",
+     "42 mm (grosor 11,6 mm)"
+    ],
+    [
+     "Movimiento",
+     "Automático H-30, 80 horas de reserva de marcha, con día y fecha"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Negra"
+    ],
+    [
+     "Bisel",
+     "Fijo, de acero inoxidable"
+    ],
+    [
+     "Sumergible",
+     "100 m"
+    ],
+    [
+     "Estado",
+     "9/10"
+    ],
+    [
+     "Contenido",
+     "Full set, con garantía de 04/07/2026. Correa: de camuflaje, con interior en beige"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r736a35409c95059a.webp",
+   "img": "fotos/r736a35409c95059a.webp",
    "name": "Rado Captain Cook Automatic",
    "ref": "Ref. R32138303 · 42 mm (grosor 12,3 mm) · full set, con garantía de 02/12/2023",
-   "url": "https://www.mastercollectionsclub.com/rado-captain-cook-automatic-r32138303.html",
+   "url": "rado-captain-cook-automatic-r32138303.html",
    "price": "1.350 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r736a35409c95059a.webp",
+    "fotos/rddc84bb967ac6963.webp",
+    "fotos/re5af861cbd285632.webp",
+    "fotos/r262459704210bfcc.webp",
+    "fotos/r9608b41602d5e2af.webp",
+    "fotos/rb141eef71d40706d.webp",
+    "fotos/r7015cad279faacc4.webp",
+    "fotos/r7cbe3e51de6379dc.webp",
+    "fotos/r7df31067131e481e.webp",
+    "fotos/r13dde19c5e99e246.webp",
+    "fotos/r7672a5929a065fe2.webp",
+    "fotos/rcac243d10a6b3667.webp",
+    "fotos/r4ef72776b8098891.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "R32138303"
+    ],
+    [
+     "Tamaño",
+     "42 mm (grosor 12,3 mm)"
+    ],
+    [
+     "Movimiento",
+     "Automático Rado R763, 80 horas de reserva de marcha, con fecha"
+    ],
+    [
+     "Cristal",
+     "Zafiro abombado"
+    ],
+    [
+     "Esfera",
+     "Verde con degradado a negro"
+    ],
+    [
+     "Bisel",
+     "Verde y dorado, con inserto de cerámica"
+    ],
+    [
+     "Sumergible",
+     "300 m"
+    ],
+    [
+     "Estado",
+     "8,5/10"
+    ],
+    [
+     "Contenido",
+     "Full set, con garantía de 02/12/2023. Brazalete: acero inoxidable, con eslabones centrales dorados (PVD)"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/rd202382f91923a81.webp",
+   "img": "fotos/rd202382f91923a81.webp",
    "name": "Seiko Prospex \"Monster\" Automatic",
    "ref": "Ref. SRPD25K1 · 42,4 mm (grosor 13,4 mm) · full set, con garantía de 26/07/2021",
-   "url": "https://www.mastercollectionsclub.com/seiko-prospex-monster-automatic-srpd25k1.html",
+   "url": "seiko-prospex-monster-automatic-srpd25k1.html",
    "price": "350 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/rd202382f91923a81.webp",
+    "fotos/rdfacfc580d8fdb4e.webp",
+    "fotos/rae7e5642f129c04d.webp",
+    "fotos/rea7dd17f6b4b858b.webp",
+    "fotos/r20ed1310268d235b.webp",
+    "fotos/re9213c5d0b17c6e8.webp",
+    "fotos/rb7bc12e135da00f1.webp",
+    "fotos/rb7740414584c7387.webp",
+    "fotos/r95086146ec11bcac.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "SRPD25K1"
+    ],
+    [
+     "Tamaño",
+     "42,4 mm (grosor 13,4 mm)"
+    ],
+    [
+     "Movimiento",
+     "Automático 4R36, unas 41 horas de reserva de marcha, con día y fecha"
+    ],
+    [
+     "Cristal",
+     "Hardlex, con lupa en el calendario"
+    ],
+    [
+     "Esfera",
+     "Azul"
+    ],
+    [
+     "Bisel",
+     "Giratorio unidireccional, negro"
+    ],
+    [
+     "Sumergible",
+     "200 m"
+    ],
+    [
+     "Estado",
+     "8/10"
+    ],
+    [
+     "Contenido",
+     "Full set, con garantía de 26/07/2021. Brazalete: acero inoxidable"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/fotos/r7070a1270c671a71.webp",
+   "img": "fotos/r7070a1270c671a71.webp",
    "name": "Zeppelin LZ 127 Graf Zeppelin Automatic",
    "ref": "Ref. 8656-3 · 40 mm (grosor 12 mm) · full set",
-   "url": "https://www.mastercollectionsclub.com/zeppelin-lz-127-graf-zeppelin-automatic-8656-3.html",
+   "url": "zeppelin-lz-127-graf-zeppelin-automatic-8656-3.html",
    "price": "340 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "fotos/r7070a1270c671a71.webp",
+    "fotos/r49c62894ec4f7925.webp",
+    "fotos/r53166f02855b58de.webp",
+    "fotos/r8bd9ce12eb34d519.webp",
+    "fotos/redfcc7c3cab316b2.webp",
+    "fotos/r880b26a67600d76f.webp",
+    "fotos/r4c742e5aa725007a.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "8656-3"
+    ],
+    [
+     "Tamaño",
+     "40 mm (grosor 12 mm)"
+    ],
+    [
+     "Movimiento",
+     "Automático Miyota 821A, 21 rubíes, unas 42 horas de reserva de marcha, con fecha"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Marrón, con números arábigos"
+    ],
+    [
+     "Sumergible",
+     "50 m (5 ATM)"
+    ],
+    [
+     "Estado",
+     "8/10"
+    ],
+    [
+     "Contenido",
+     "Full set. Correa: piel marrón con costuras claras"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/rolex.webp",
+   "img": "img/rolex.webp",
    "name": "Rolex Submariner Date",
    "ref": "Ref. 16610 · 40 mm · solo reloj",
-   "url": "https://www.mastercollectionsclub.com/rolex-submariner-date-16610.html",
+   "url": "rolex-submariner-date-16610.html",
    "price": "7.280 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "img/rolex.webp",
+    "fotos/r2d5ab61ceba27d84.webp",
+    "fotos/ra3b6fd3d54e27ea3.webp",
+    "fotos/r0fc3c9569afc50e6.webp",
+    "fotos/r44760e156ba28dfa.webp",
+    "fotos/r8c5100e160f49953.webp",
+    "fotos/rf78ea27defb5c094.webp",
+    "fotos/ra3ce03b95c44805f.webp",
+    "fotos/rbd029644f78868ea.webp",
+    "fotos/ra89f93d0091fcf1f.webp",
+    "fotos/r5ff7a0834ead7755.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "16610"
+    ],
+    [
+     "Tamaño",
+     "40 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático, calibre 3135, cronómetro certificado"
+    ],
+    [
+     "Reserva de marcha",
+     "48 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro con lupa Cyclops"
+    ],
+    [
+     "Esfera",
+     "Negra"
+    ],
+    [
+     "Bisel",
+     "Unidireccional negro"
+    ],
+    [
+     "Sumergible",
+     "300 m"
+    ],
+    [
+     "Estado",
+     "8/10"
+    ],
+    [
+     "Contenido",
+     "Solo reloj"
+    ]
+   ],
+   "avisoSerie": false
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/cartier-1.webp",
+   "img": "img/cartier-1.webp",
    "name": "Cartier Santos 100 Medium",
    "ref": "Ref. 2878 · 35,6 × 44,2 mm · caja y certificado",
-   "url": "https://www.mastercollectionsclub.com/cartier-santos-100-2878.html",
+   "url": "cartier-santos-100-2878.html",
    "price": "3.980 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "img/cartier-1.webp",
+    "img/n-cartier-7.webp",
+    "img/n-cartier-8.webp",
+    "img/n-cartier-5.webp",
+    "img/n-cartier-6.webp",
+    "img/n-cartier-4.webp",
+    "img/n-cartier-2.webp",
+    "img/n-cartier-3.webp",
+    "img/cartier-2.webp",
+    "img/cartier-3.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "2878"
+    ],
+    [
+     "Tamaño",
+     "35,6 × 44,2 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático, calibre 076"
+    ],
+    [
+     "Reserva de marcha",
+     "38 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro"
+    ],
+    [
+     "Esfera",
+     "Plateada con números romanos"
+    ],
+    [
+     "Bisel",
+     "Fijo de acero con 8 tornillos"
+    ],
+    [
+     "Sumergible",
+     "100 m"
+    ],
+    [
+     "Estado",
+     "9,5/10"
+    ],
+    [
+     "Contenido",
+     "Caja y certificado de garantía Cartier (12/2015), con correa de piel Cartier"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/tudor.webp",
+   "img": "img/tudor.webp",
    "name": "Tudor Black Bay Blue",
    "ref": "Ref. 79230B · 41 mm · caja y garantía",
-   "url": "https://www.mastercollectionsclub.com/tudor-black-bay-blue-79230b.html",
+   "url": "tudor-black-bay-blue-79230b.html",
    "price": "2.775 €",
    "was": "",
-   "used": true
+   "used": true,
+   "fotos": [
+    "img/tudor.webp",
+    "img/n-tudor-3.webp",
+    "img/n-tudor-2.webp",
+    "img/n-tudor-1.webp",
+    "img/n-tudor-4.webp",
+    "img/n-tudor-5.webp",
+    "img/n-tudor-7.webp",
+    "img/n-tudor-8.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "79230B"
+    ],
+    [
+     "Tamaño",
+     "41 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático de manufactura, calibre MT5602, cronómetro certificado COSC"
+    ],
+    [
+     "Reserva de marcha",
+     "70 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro abombado"
+    ],
+    [
+     "Esfera",
+     "Negra"
+    ],
+    [
+     "Bisel",
+     "Unidireccional azul"
+    ],
+    [
+     "Sumergible",
+     "200 m"
+    ],
+    [
+     "Estado",
+     "9/10"
+    ],
+    [
+     "Contenido",
+     "Caja y tarjeta de garantía de 09/2022, con correa de piel negra"
+    ],
+    [
+     "Garantía",
+     "Oficial hasta 09/2027"
+    ]
+   ],
+   "avisoSerie": true
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/citizen.webp",
+   "img": "img/citizen.webp",
    "name": "Citizen Series 8 880 GMT",
    "ref": "Ref. NB6031-56E · 41 mm · full set",
-   "url": "https://www.mastercollectionsclub.com/citizen-series-8-gmt-nb6031.html",
+   "url": "citizen-series-8-gmt-nb6031.html",
    "price": "615 €",
    "was": "675 €",
-   "used": true
+   "used": true,
+   "fotos": [
+    "img/citizen.webp",
+    "img/n-citizen-2.webp",
+    "img/n-citizen-1.webp",
+    "img/n-citizen-7.webp",
+    "img/n-citizen-6.webp",
+    "img/n-citizen-4.webp",
+    "img/n-citizen-5.webp",
+    "img/n-citizen-8.webp"
+   ],
+   "specs": [
+    [
+     "Referencia",
+     "NB6031-56E"
+    ],
+    [
+     "Tamaño",
+     "41 mm"
+    ],
+    [
+     "Movimiento",
+     "Automático GMT, calibre 9054"
+    ],
+    [
+     "Reserva de marcha",
+     "50 horas"
+    ],
+    [
+     "Cristal",
+     "Zafiro antirreflejo"
+    ],
+    [
+     "Esfera",
+     "Negra texturizada"
+    ],
+    [
+     "Bisel",
+     "Bidireccional negro y azul, escala de 24 h"
+    ],
+    [
+     "Sumergible",
+     "100 m"
+    ],
+    [
+     "Estado",
+     "10/10"
+    ],
+    [
+     "Contenido",
+     "Full set"
+    ]
+   ],
+   "avisoSerie": false
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/venezianico.webp",
+   "img": "img/venezianico.webp",
    "name": "Venezianico",
    "ref": "Esfera burdeos, con calendario, sol y luna",
-   "url": "https://www.mastercollectionsclub.com/venezianico.html",
+   "url": "venezianico.html",
    "price": "975 €",
    "was": "1.100 €",
-   "used": false
+   "used": false,
+   "fotos": [
+    "img/venezianico.webp",
+    "fotos/r7fcd490a03098b60.webp",
+    "fotos/rb218b7461ada3463.webp",
+    "fotos/r64dd604a4b1032e1.webp",
+    "fotos/r9d8d28082afff3b1.webp",
+    "fotos/r25b20b4ea7e3079d.webp",
+    "fotos/r23a9deef6f845f71.webp",
+    "fotos/rfdbf16a85f57eb30.webp"
+   ],
+   "specs": [
+    [
+     "Esfera",
+     "Burdeos, con calendario, sol y luna"
+    ]
+   ],
+   "avisoSerie": true
   }
  ],
  "msgs": [
   {
-   "img": "https://www.mastercollectionsclub.com/img/op-constellation.webp",
+   "img": "img/op-constellation.webp",
    "lines": [
     "Buenas tardes toni ya ha llegado el reloj, vaya espectaculo es precioso y esta perfecto.",
     "Muchisimas gracias por todo y ser tan atento volvere a comprar seguro 😊"
@@ -265,7 +1625,7 @@
    "who": "Compró un Omega Constellation"
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/op-seamaster.webp",
+   "img": "img/op-seamaster.webp",
    "lines": [
     "Acaba de llegar amigo todo perfecto toni",
     "Muchas gracias por todo 💜"
@@ -274,7 +1634,7 @@
    "who": "Compró un Omega Seamaster"
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/op-aquaracer.webp",
+   "img": "img/op-aquaracer.webp",
    "lines": [
     "Ya me ha llegado todo fenomenal",
     "Q bonito el reloj y que buenas condiciones para su año!!"
@@ -283,7 +1643,7 @@
    "who": "Compró un TAG Heuer Aquaracer"
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/op-seagull.webp",
+   "img": "img/op-seagull.webp",
    "lines": [
     "Buenos días Toni, ya me ha llegado el Seagull, esta en buen estado y funciona muy bien"
    ],
@@ -291,7 +1651,7 @@
    "who": "Compró un cronógrafo Seagull"
   },
   {
-   "img": "https://www.mastercollectionsclub.com/img/op-citizen.webp",
+   "img": "img/op-citizen.webp",
    "lines": [
     "Muy guapo, gracias por el envío tan rápido 🙌🏻🙌🏻"
    ],
