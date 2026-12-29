@@ -1,17 +1,18 @@
 [build]
   command = "npm run build"
+  publish = "public"
 
-# Runtime de Next.js en Netlify (en los builds por git no se instala solo).
-[[plugins]]
-  package = "@netlify/plugin-nextjs"
+# Mientras no se publique en el dominio definitivo, fuera de buscadores.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 
-# Despliegue de DEMO (datos ficticios). Estas variables se inyectan en el build.
-[context.production.environment]
-  NEXT_PUBLIC_DEMO_MODE = "true"
-  NEXT_PUBLIC_SITE_URL = "https://mastercollections-demo.netlify.app"
-
-[context.deploy-preview.environment]
-  NEXT_PUBLIC_DEMO_MODE = "true"
-
-[context.branch-deploy.environment]
-  NEXT_PUBLIC_DEMO_MODE = "true"
+[[headers]]
+  for = "/fuentes/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

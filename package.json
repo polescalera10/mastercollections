@@ -1,28 +1,24 @@
 {
   "name": "master-collections",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Landing de Master Collections — comunidad de compraventa y aprendizaje de relojes de segunda mano.",
+  "type": "module",
+  "description": "Web de Master Collections: el recorrido de un reloj en 3D, escaparate y opiniones.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "build": "npm run js && npm run pagina",
+    "js": "esbuild src/main.js --bundle --minify --format=esm --target=es2020 --outfile=public/app.js",
+    "pagina": "node scripts/pagina.mjs",
+    "stock": "node scripts/stock.mjs && npm run pagina",
+    "dev": "npm run build && python3 -m http.server 4173 --directory public",
+    "test": "node scripts/prueba-scroll.mjs"
   },
   "dependencies": {
-    "@netlify/blobs": "^11.1.9",
-    "framer-motion": "^11.3.8",
-    "next": "^16.4.6",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "n8ao": "^2.1.2",
+    "postprocessing": "^6.39.6",
+    "three": "^0.188.0",
+    "esbuild": "^0.28.2"
   },
   "devDependencies": {
-    "@types/node": "^20.14.10",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "autoprefixer": "^10.4.19",
-    "postcss": "^8.4.39",
-    "tailwindcss": "^3.4.6",
-    "typescript": "^5.5.3"
+    "puppeteer-core": "^26.3.0"
   }
 }
