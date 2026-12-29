@@ -94,7 +94,7 @@ main,footer{position:relative;z-index:2}
 .carril .ficha.on>:nth-child(n+3),.carril .cita.on>:nth-child(n+2){transition-delay:.15s}
 .cita blockquote{font:300 clamp(23px,2.05vw,34px)/1.32 Outfit,sans-serif;letter-spacing:-.012em;display:grid;gap:.5em}
 .cita figcaption{color:var(--soft)}
-.mando{position:absolute;z-index:61;right:var(--gut);bottom:34px;display:flex;align-items:center;gap:6px;opacity:0;transition:opacity .5s}
+.mando{position:absolute;z-index:61;right:var(--gut);bottom:78px;display:flex;align-items:center;gap:6px;opacity:0;transition:opacity .5s}
 .vivo .mando{opacity:1}
 .mando button{width:50px;height:50px;border:0;border-radius:50%;background:none;color:var(--fg);cursor:pointer;transition:background .4s}
 .mando button:hover{background:rgba(128,140,160,.2)}
@@ -162,8 +162,8 @@ footer a{margin-left:22px;text-decoration:none}footer a:hover{color:#fff}
   .cards{left:50%;top:29.5%}.card{width:min(62vw,33vh)}
   .carril .pin{perspective-origin:50% 31%}
   .ficha h3{font-size:27px}.price{font-size:29px}.cita blockquote{font-size:22px}
-  .carril .panel{padding-bottom:96px}
-  .mando{left:var(--gut);bottom:26px}.skip{order:3;margin:0 0 0 auto}.mando button{margin-left:-10px;margin-right:14px}
+  .carril .panel{padding-bottom:124px}
+  .mando{left:var(--gut);bottom:62px}.skip{order:3;margin:0 0 0 auto}.mando button{margin-left:-10px;margin-right:14px}
   .columna{left:var(--gut);bottom:41%}.columna>div{columns:1;padding-top:4vh}.columna blockquote{font-size:18px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-in>*{animation:none}.panel>*{transition:none!important}}
